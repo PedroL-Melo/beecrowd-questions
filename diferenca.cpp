@@ -1,4 +1,3 @@
-//(A * B - C * D)
 #include <stdio.h>
 		 
 int main() {
@@ -7,6 +6,6 @@ int main() {
 	scanf("%d%d%lf", &a, &b, &c);
 	salario = b * c;
 	printf("NUMBER = %d\n", a);
-	printf("SALARY = %.2lf\n", salario);
+	printf("SALARY = U$ %.2lf\n", salario);
 	return 0;
 }
